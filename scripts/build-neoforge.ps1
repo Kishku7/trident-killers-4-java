@@ -30,6 +30,7 @@ $m26 = [ordered]@{
   # anonymous subclass HolderSet.emptyNamed returns), before any mod source is compiled. MDG 2.0.147
   # builds it clean -- bumped in NeoForge/26/build.gradle.
   "26.3" = @{ mc="26.3";   nf="26.3.0.6-beta";   nfRange="[26.3.0-alpha,)"; mcRange="[26.3,26.4)"; pf="97" }
+  "26.4" = @{ mc="26.4";   nf="26.4.0.0-beta";   nfRange="[26.4.0-alpha,)"; mcRange="[26.4,26.5)"; pf="104" }
 }
 # Auto-discover pre-26 cells (everything under NeoForge/ except the 26 matrix cell).
 $preCells = @(Get-ChildItem $root -Directory | Where-Object { $_.Name -ne "26" } | Select-Object -ExpandProperty Name | Sort-Object)
