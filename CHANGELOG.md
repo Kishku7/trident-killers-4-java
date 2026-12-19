@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [1.5.1] - 2026-12-11
 
-For the Minecraft 26.4 NeoForge build only. Every other build is unchanged.
+For the Minecraft 26.4 builds only. The change below is in the NeoForge build; the Fabric build is unchanged in behaviour and carries the same number so both loaders match. Every other build is unchanged.
 
 - Changed: rebuilt and tested against NeoForge 26.4.0.19-beta (was 26.4.0.0-beta). There is no change in behaviour, and the jar still loads on every NeoForge 26.4 build.
 
